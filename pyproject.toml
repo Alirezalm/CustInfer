@@ -1,0 +1,18 @@
+[project]
+name = "custinfer"
+version = "0.1.0"
+description = "Custom LLM inference engine"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = [
+    "huggingface-hub>=2.6.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
